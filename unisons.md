@@ -1,0 +1,1 @@
+simultaneous performance or utterance of action or speech by a group or crowd working as single unit.

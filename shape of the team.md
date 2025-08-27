@@ -1,0 +1,1 @@
+the pattern of working into which team members settle to perform their given tasks.
